@@ -1,79 +1,162 @@
 # Hi, I'm Yahani Chalakshana Dissanayake
 
-Computer Science Undergraduate  
-Python | Java | JavaScript | HTML | CSS  
-Colombo, Sri Lanka  
+### Computer Science Undergraduate | Aspiring Technology & Business Professional
+
+Python | Java | JavaScript | React | HTML | CSS  
+Colombo, Sri Lanka
 
 I'm a Computer Science undergraduate at the **Informatics Institute of Technology (IIT), Sri Lanka**, affiliated with the **University of Westminster, UK**.
 
-I completed my **Foundation Certificate in Higher Education with Distinction** and have successfully completed the first and second years of my **BSc (Hons) Computer Science** degree.
+I completed my **Foundation Certificate in Higher Education with Distinction** and have successfully completed the **first and second years** of my BSc (Hons) Computer Science degree.
 
-I'm currently progressing through the final stage of my degree through the **part-time pathway**, with my fourth year beginning in September 2026.
+I am currently progressing through the final stage of my degree through the **part-time pathway**, beginning my fourth year in **September 2026**.
+
+I enjoy building software, learning new technologies, solving problems, and exploring how technology can be applied to real-world business challenges.
+
+---
 
 ## About Me
 
--  BSc (Hons) Computer Science undergraduate
--  Informatics Institute of Technology (IIT), Sri Lanka
--  Affiliated with the University of Westminster, UK
--  Foundation Certificate in Higher Education – Distinction
--  Interested in software development, business technology, and problem solving
--  Currently developing my skills through academic and personal projects
--  Member of Rotaract and IEEE clubs
--  Interested in careers that combine technology and business
+- BSc (Hons) Computer Science Undergraduate
+- Informatics Institute of Technology (IIT), Sri Lanka
+- Affiliated with the University of Westminster, UK
+- Foundation Certificate in Higher Education – **Distinction**
+- Successfully completed Year 1 and Year 2 of my degree
+- Interested in software development and technology solutions
+- Interested in the intersection of **technology and business**
+- Continuously developing my technical and professional skills
+- Member of **Rotaract** and **IEEE**
+- Interested in building a career combining **technology, problem solving, and business**
+
+---
 
 ## Technical Skills
 
-### Programming
+### Programming Languages
+
 - Python
 - Java
 - JavaScript
 
 ### Web Development
-- HTML
-- CSS
+
+- HTML5
+- CSS3
 - React
+- Responsive Web Development
 
-### Databases & APIs
-- SQL
+### APIs & Backend
+
 - REST APIs
+- JAX-RS
+- JSON
 
-### Tools & Technologies
+### Databases & Data
+
+- SQL
+- JSON Data Handling
+- Data Structures
+
+### Tools & Development
+
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
 - NetBeans
+- Tkinter
+
+---
 
 ## Featured Projects
 
 ### Bank Management System
-Python-based banking system developed to manage customer accounts, deposits, withdrawals, customer information and validation.
 
-**Technologies:** Python
+A Python-based banking management application designed to manage customer accounts and banking operations.
+
+**Key areas:**
+- Customer management
+- Account management
+- Deposits and withdrawals
+- Input validation
+- Error handling
+
+**Technologies:** `Python`
+
+---
 
 ### MathBro Game
-Console-based mathematical game developed using Python with multiple difficulty levels, random question generation, score tracking, text-file history and HTML result generation.
 
-**Technologies:** Python, HTML
+A console-based mathematical game developed using Python.
+
+**Features:**
+- Multiple difficulty levels
+- Random question generation
+- Score tracking
+- Text-file history
+- HTML result generation
+
+**Technologies:** `Python` `HTML`
+
+---
 
 ### Personal Task Manager
-Python task management application featuring CRUD operations, JSON persistence, filtering, searching, sorting and a Tkinter graphical interface.
 
-**Technologies:** Python, Tkinter, JSON
+A Python-based task management application developed through multiple stages, progressing from basic CRUD operations to persistent data storage and a graphical user interface.
+
+**Features:**
+- Create, view, update and delete tasks
+- JSON persistence
+- Task searching and filtering
+- Sorting
+- Tkinter graphical interface
+
+**Technologies:** `Python` `Tkinter` `JSON`
+
+---
 
 ### SmartCampus API
-REST API project developed to manage smart campus sensor and room-related information.
 
-**Technologies:** Java, JAX-RS, REST API
+A RESTful API developed as part of my Client-Server Architectures coursework to manage smart campus rooms, sensors and historical sensor readings.
+
+The project demonstrates RESTful architecture and JAX-RS implementation, including resource management, nested resources, validation, exception handling and API logging.
+
+**Technologies:** `Java` `JAX-RS` `REST API` `JSON`
+
+---
 
 ### UniQ
-Web-based project developed using JavaScript and modern web technologies.
 
-**Technologies:** JavaScript
+A full-stack university platform designed to bring academic, wellbeing, and career-related support into one centralised web application. UniQ provides students with personalised dashboards, academic resources, wellbeing support, career opportunities, an AI chatbot, and secure role-based access.
 
-### Estate Agent Application
-Web application developed as part of my academic work with property searching and filtering functionality.
+**Key Features:**
+-  Academic resources, modules, timetables and study materials
+-  Wellbeing support and emergency resources
+-  Job, internship and career development resources
+-  Personalised student dashboard
+-  AI chatbot for student queries and navigation
+-  Secure authentication and role-based access
+-  Human-centred and responsive user interface
 
-**Technologies:** React, JavaScript, CSS
+**Technologies:** `React` `Next.js` `JavaScript` `HTML` `CSS` `Tailwind CSS` `shadcn/ui` `Node.js` `Express.js` `MongoDB` `Recharts`
+
+---
+
+### Estate Agent Web Application
+
+A responsive client-side property search application developed using React.
+
+**Features:**
+- Property searching and filtering
+- Multiple search criteria
+- Property details
+- Image galleries
+- Property favorites
+- Responsive layouts
+- Interactive user interface
+
+**Technologies:** `React` `JavaScript` `HTML` `CSS`
+
+---
 
 ## Currently Learning
 
@@ -81,26 +164,59 @@ Web application developed as part of my academic work with property searching an
 - Java
 - React
 - Software Development
-- Databases
-- Algorithms
+- Algorithms & Data Structures
+- Database Systems
+- RESTful API Development
 - Artificial Intelligence
+- Web Development
 - Business & Technology
-
-## Career Interests
-
-I'm interested in opportunities that combine **technology, problem solving and business**, particularly areas such as:
-
-- Business Analysis
-- Software Engineering
-- IT Consulting
-- Technology Management
-- Software & Technology Solutions
-
-## Connect With Me
-
-- LinkedIn: www.linkedin.com/in/yahani-dissanayake  
-- GitHub: https://github.com/Yahani-Chalakshana
 
 ---
 
-Feel free to explore my repositories and projects.
+## Career Interests
+
+I am particularly interested in careers where **technology and business come together**.
+
+### Areas I'm interested in:
+
+-  Business Analysis
+-  Software Engineering
+-  IT Consulting
+-  Technology Management
+-  Software & Technology Solutions
+-  Digital Transformation
+
+My long-term goal is to develop strong technical expertise while also understanding how technology can solve business problems and create practical value.
+
+---
+
+## What I'm Working Towards
+
+As I progress through my Computer Science degree, I am focusing on:
+
+- Building a stronger software development portfolio
+- Improving my programming and problem-solving skills
+- Developing real-world projects
+- Strengthening my knowledge of software engineering
+- Learning how technology supports business processes
+- Developing both technical and professional skills
+
+---
+
+## Let's Connect
+
+I'm always interested in connecting with students, developers, technology professionals and people interested in the intersection of **technology and business**.
+
+### Find Me Online
+
+**LinkedIn:**  
+www.linkedin.com/in/yahani-dissanayake
+
+**GitHub:**  
+https://github.com/Yahani-Chalakshana
+
+---
+
+Feel free to explore my repositories and projects!
+
+Thanks for visiting my profile.
