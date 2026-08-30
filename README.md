@@ -126,18 +126,17 @@ The project demonstrates RESTful architecture and JAX-RS implementation, includi
 
 ### UniQ
 
-A full-stack university platform designed to bring academic, wellbeing, and career-related support into one centralised web application. UniQ provides students with personalised dashboards, academic resources, wellbeing support, career opportunities, an AI chatbot, and secure role-based access.
+A full-stack university platform designed to bring academic, wellbeing, and career-related support into one centralised web application. UniQ provides students with personalised dashboards, academic resources, wellbeing support, career opportunities, and secure role-based access.
 
 **Key Features:**
 -  Academic resources, modules, timetables and study materials
 -  Wellbeing support and emergency resources
 -  Job, internship and career development resources
 -  Personalised student dashboard
--  AI chatbot for student queries and navigation
 -  Secure authentication and role-based access
 -  Human-centred and responsive user interface
 
-**Technologies:** `React` `Next.js` `JavaScript` `HTML` `CSS` `Tailwind CSS` `shadcn/ui` `Node.js` `Express.js` `MongoDB` `Recharts`
+**Technologies:** `React` `JavaScript` `HTML` `CSS` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
 
 ---
 
