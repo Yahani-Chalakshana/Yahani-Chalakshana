@@ -98,8 +98,8 @@ I'm interested in opportunities that combine **technology, problem solving and b
 
 ## Connect With Me
 
-- LinkedIn: [Add your LinkedIn profile here]
-- GitHub: [Add your GitHub profile here]
+- LinkedIn: www.linkedin.com/in/yahani-dissanayake  
+- GitHub: https://github.com/Yahani-Chalakshana
 
 ---
 
