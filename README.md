@@ -28,12 +28,12 @@ I’m still learning, still building, and always curious about what I can create
 
 ## Currently Exploring
 
-`Artificial Intelligence`   
-`Cyber Security`  
-`Software Development`  
-`Web Development`    
-`Database Systems`  
-`Business Technology`
+Artificial Intelligence   
+Cyber Security  
+Software Development  
+Web Development    
+Database Systems  
+Business Technology
 
 ---
 
