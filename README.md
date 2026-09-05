@@ -12,24 +12,28 @@ I’m still learning, still building, and always curious about what I can create
 
 ## Tech I Work With
 
-**Languages**
+**Languages**  
 `Python` `Java` `JavaScript`
 
-**Web**
+**Web**  
 `HTML` `CSS` `React`
 
-**Backend & APIs**
+**Backend & APIs**  
 `REST APIs` `JAX-RS` `Node.js` `Express.js`
 
-**Databases**
+**Databases**  
 `MySQL` `SQL` `MongoDB`
 
 ---
 
 ## Currently Exploring
 
-`Artificial Intelligence` • `Software Development` • `Web Development`  
-`APIs` • `Algorithms` • `Database Systems` • `Business Technology`
+`Artificial Intelligence`   
+`Cyber Security`  
+`Software Development`  
+`Web Development`    
+`Database Systems`  
+`Business Technology`
 
 ---
 
@@ -43,8 +47,8 @@ I'm working towards a career that combines:
 
 ## Let's Connect
 
-**LinkedIn:** [Yahani Dissanayake](https://linkedin.com/in/yahani-dissanayake)  
-**GitHub:** [@Yahani-Chalakshana](https://github.com/Yahani-Chalakshana)
+**LinkedIn:** (https://linkedin.com/in/yahani-dissanayake)  
+**GitHub:** (https://github.com/Yahani-Chalakshana)
 
 ---
 
